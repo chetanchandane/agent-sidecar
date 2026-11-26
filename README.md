@@ -1,8 +1,16 @@
-# Claude Watcher
+# Agent Sidecar
 
 **Stop checking terminals to see whether your AI agent needs you.**
 
-Claude Watcher is a lightweight, native macOS floating overlay that tracks your coding agents in real time—so you never miss a finished task or leave an agent waiting for approval.
+Agent Sidecar is a lightweight, native macOS floating overlay that tracks your coding agents in real time—so you never miss a finished task or leave an agent waiting for approval.
+
+<p align="center">
+  <img src="docs/demo.gif" alt="Overlay showing agents working, a permission request with Allow and Deny, then a finished task" width="800">
+  <br>
+  <sub>Blue while working, amber when an agent needs you, green when it's done.</sub>
+</p>
+
+> **Note:** the app and its files still use the earlier name, *Claude Watcher* (for example `~/Applications/Claude Watcher.app` and `~/.claude-watcher/`). They'll be renamed in a future release.
 
 ## Features
 
@@ -79,4 +87,4 @@ python3 scripts/setup_hook_capture.py --apply
 ./uninstall.sh
 ```
 
-This stops the app, removes the LaunchAgent, moves `~/Applications/Claude Watcher.app` to the Trash, and cleanly strips Claude Watcher hooks from `~/.claude/settings.json`. Logs in `~/.claude-watcher/` and any optional Codex/Antigravity capture hooks are left intact for you to remove if desired.
+This stops the app, removes the LaunchAgent, moves `~/Applications/Claude Watcher.app` to the Trash, and cleanly strips Agent Sidecar hooks from `~/.claude/settings.json`. Logs in `~/.claude-watcher/` and any optional Codex/Antigravity capture hooks are left intact for you to remove if desired.
